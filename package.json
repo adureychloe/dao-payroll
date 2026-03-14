@@ -1,0 +1,21 @@
+{
+  "name": "dao-payroll",
+  "version": "1.0.0",
+  "description": "DAO 薪资系统 - Decentralized Payroll for DAOs",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "keywords": ["dao", "payroll", "salary", "vesting", "web3"],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "@gnosis.pm/safe-contracts": "^1.3.0"
+  }
+}
